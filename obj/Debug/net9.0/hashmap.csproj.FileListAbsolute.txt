@@ -1,0 +1,14 @@
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\hashmap\bin\Debug\net9.0\hashmap.exe
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\hashmap\bin\Debug\net9.0\hashmap.deps.json
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\hashmap\bin\Debug\net9.0\hashmap.runtimeconfig.json
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\hashmap\bin\Debug\net9.0\hashmap.dll
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\hashmap\bin\Debug\net9.0\hashmap.pdb
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\hashmap\obj\Debug\net9.0\hashmap.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\hashmap\obj\Debug\net9.0\hashmap.AssemblyInfoInputs.cache
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\hashmap\obj\Debug\net9.0\hashmap.AssemblyInfo.cs
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\hashmap\obj\Debug\net9.0\hashmap.csproj.CoreCompileInputs.cache
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\hashmap\obj\Debug\net9.0\hashmap.dll
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\hashmap\obj\Debug\net9.0\refint\hashmap.dll
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\hashmap\obj\Debug\net9.0\hashmap.pdb
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\hashmap\obj\Debug\net9.0\hashmap.genruntimeconfig.cache
+C:\Users\Thiag\OneDrive\Área de Trabalho\Bc. de dados\hashmap\obj\Debug\net9.0\ref\hashmap.dll
